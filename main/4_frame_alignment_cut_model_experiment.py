@@ -506,7 +506,7 @@ def train_one_group(X, Y, group_name, frames, neurons, n_class, cfg):
         all_fold_test_true = []
 
         hs = cfg['hidden_sizes'] if model_name == 'MLP' else cfg.get('temporal_hidden_sizes', cfg['hidden_sizes'])
-        batch_size = 32 if model_name in ('Transformer', 'TCN', 'BiLSTM', 'BiGRU') else cfg['batch_size']
+        batch_size = 128 if model_name in ('TCN') else cfg['batch_size']
 
         for k, (tr_idx, va_idx) in enumerate(folds):
             print(f"\n  [{group_name}][{model_name}] Fold {k+1}/{cfg['n_folds']}  "
