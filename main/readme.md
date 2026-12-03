@@ -174,7 +174,7 @@ python 3_frame_alignment_cut_experiment.py --duration 2.5
 | -------------- | --------------------------------------------------------------------------- |
 | Script         | `4_frame_alignment_cut_model_experiment.py`                               |
 | Data           | `04_model_ready/{group}_merged.mat` (flat structure from Step 4)          |
-| Models         | MLP, TempCNN, TCN, BiLSTM, BiGRU, Transformer + SVM baseline                |
+| Models         | MLP, TempCNN, TCN, BiLSTM, BiGRU, Transformer + SVM               |
 | Group          | `--group t_200`, or interactive selection from available `*_merged.mat` |
 | `--duration` | not used — already fixed (固化) in the Step 4 `.mat` file                |
 
