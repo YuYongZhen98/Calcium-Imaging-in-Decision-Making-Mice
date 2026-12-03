@@ -5,7 +5,7 @@
 
 用法：
     cd main/
-    python 3_frame_alignment_cut_mat.py                          # 默认 2.5s, target_cells=69
+    python 3_frame_alignment_cut_mat.py                          # 默认 2.5s, target_cells=200
     python 3_frame_alignment_cut_mat.py --duration 2.0           # 2.0s 数据
     python 3_frame_alignment_cut_mat.py --target-cells 40 60 69 86 90 114 150 200 227 242 250   # 多个目标值
     python 3_frame_alignment_cut_mat.py --dataset 8_32kHz        # 只跑一个数据集
@@ -29,7 +29,7 @@ DATASET_NAMES = ["8_32kHz", "4_16kHz", "7_28kHz"]
 DEFAULT_INPUT = "./02_alignment"
 DEFAULT_OUTPUT = "./03_cutcell"
 DEFAULT_DURATION = 2.5
-DEFAULT_TARGET_CELLS = [69]
+DEFAULT_TARGET_CELLS = [200]
 
 
 def make_dir_suffix(duration_sec: float) -> str:
