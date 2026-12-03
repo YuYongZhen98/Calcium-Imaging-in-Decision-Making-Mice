@@ -57,10 +57,10 @@ CONFIG = {
     'weight_decay': 1e-4,
     'dropout': 0.3,
     'batch_size': 256,
-    'num_epochs': 5,
-    'n_folds': 3,
+    'num_epochs': 100,
+    'n_folds': 10,
     'test_ratio': 0.2,
-    'seed': [42],
+    'seed': [42, 123, 7, 2024, 999, 2025, 314, 2718, 1618, 8888],
     'save_dir': f'./experiment_results/{EXP_NAME}',
     'svm': {
         'C': 1.0,
